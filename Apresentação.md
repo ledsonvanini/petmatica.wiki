@@ -1,0 +1,19 @@
+## Apresentação
+Petmática é um software escrito em Javafx. Foi pensado para o ambiente desktop multiplataforma, ou seja, poderá ser utilizado no Windows, Linux ou MacOs. Seu foco é apresentar exercícios matemáticos compatíveis com a ementa das séries iniciais. Para utilizá-lo o usuário deve primeiramente escolher um avatar pet, dentre os disponíveis. Finalmente, uma questão surge na tela com campos de múltipla escolha, onde o usuário do sistema poderá selecionar apenas uma correta através do clique em um botão de rádio. O espaço disponível na tela é dividido entre a questão corrente, um gerador de tabuada e o espaço reservado para a depuração da questão, em caso de erro. O usuário terá apenas uma chance de inserir sua resposta para o problema. Independente de acertar o não, o usuário sempre receberá feedback da questão, bem como sua recompensa através de pontuação ou dicas e curiosidades.
+
+## Tela de Início
+![Tela de Início](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/53c16ef1-0425-4f15-9474-d5ea55fa6c19/pet_home___.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211129%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211129T021516Z&X-Amz-Expires=86400&X-Amz-Signature=3403acfd98e4fba6df42aea7d5fb2ac8b87e1c41ad89bb9b7e04314be9b67eb8&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22pet_home__%2520.png%22&x-id=GetObject)
+
+## Tecnologias
+O desenvolvimento das telas foi feito com o auxílio da ferramenta Scene Builder, um dos mais proeminentes editores WYSIWYG para FXML. A linguagem de marcação FXML é capaz de armazenar todas as informações necessárias para a geração de controles como botões, campos de textos, labels entre outros (EBBERS, 2014). Por isso, Scene Builder e FXML formam uma união perfeita, pois facilitam a criação de interfaces complexas e separam a lógica do sistema e o boilerplate necessário para gerar a parte visual. Tudo isso é organizado conforme os padrões de arquitetura Model View Controller (MVC).
+
+![Tecnologias](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/90c23e32-8169-4faa-8008-262fb9153583/pet_fxml___.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211129%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211129T021854Z&X-Amz-Expires=86400&X-Amz-Signature=6f89673576d1a7c5719906afc8421cef0f3741cfa957718b86bdee0fa1664717&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22pet_fxml__%2520.png%22&x-id=GetObject)
+
+## Componentização
+Durante a _layoutização_ de Petmática foi largamente utilizada a técnica de componentização. Isso permitiu o reaproveitamento de código FXML e, por consequência, maior performance e organização do boilerplate.
+
+![Componentização](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6f2c4cfd-9f83-4196-98a1-fc7034e4c58a/pet_addition__.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211129%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211129T022358Z&X-Amz-Expires=86400&X-Amz-Signature=aa455456f41d65a49c94e8181484634131240e84609d08cc0ccea633e33ffc2c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22pet_addition__.png%22&x-id=GetObject)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/96d6767e-6982-473f-b90c-53fc01930e3c/pet_comp_add.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211129%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211129T022458Z&X-Amz-Expires=86400&X-Amz-Signature=99de47ba750cd09483f6b9f8165bbafb3991540f34d4f0cd166448095ab5c46b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22pet_comp_add.png%22&x-id=GetObject)
+
+
+
